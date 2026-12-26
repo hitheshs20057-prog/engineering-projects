@@ -70,9 +70,14 @@ Smart mirror running on a Raspberry Pi 4B (4 GB).
 
 Smart boat with camera-based features, using an ESP32-CAM.
 
-### Weather monitoring and forest fire detection
+### Forest fire detection with Telegram alerts
 
-Automatic weather monitoring combined with machine-learning-based forest fire detection.
+Freelance project. A camera and sensor node watches a forest area and sends an alert to a Telegram chat when it detects fire. Shown working on a scale model.
+
+- ESP32-CAM images are checked for fire through a live AI API
+- Temperature, humidity and gas readings are reported to the same chat
+- Alerts are sent through the Telegram Bot API over Wi-Fi
+- **Built with:** ESP32-CAM, ESP32, temperature and humidity sensor, gas sensor, Arduino C++, Telegram Bot API
 
 ## Energy
 
