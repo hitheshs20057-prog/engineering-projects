@@ -14,9 +14,14 @@ Companion robots for interactive learning and therapy. Research, development and
 
 ### Autonomous warehouse robot simulation
 
-3D warehouse with storage racks, aisles, packages, obstacles and a mobile robot. Navigation integration is in progress.
+A virtual warehouse for developing and testing mobile robots.
 
-- **Built with:** ROS 2 Jazzy, Gazebo, Ubuntu 24.04
+- 3D environment with storage racks, aisles, loading and unloading stations, packages and obstacles
+- Mobile robot simulated in Gazebo
+- **Next step:** SLAM, Nav2 and LiDAR-based obstacle avoidance
+- **Status:** in progress
+- **Built with:** ROS 2 Jazzy, Gazebo, URDF/Xacro, Python, C++, Ubuntu 24.04
+
 
 ### Six-axis robotic arm simulation
 
@@ -32,9 +37,14 @@ Environment mapping with an RPLidar A8 and SLAM.
 
 ### AXZOR factory simulation
 
-Factory layout with machining cells and material-handling zones. In progress.
+Concept for a factory where a customer uploads a CAD file and robots handle material movement and machine tending.
 
-- **Built with:** Gazebo, ROS 2
+- Factory layout with CNC and VMC work cells
+- Raw-material storage, material handling, inspection and packaging zones
+- Web dashboard with a CAD upload interface
+- **Status:** in progress; the full workflow is not integrated end to end yet
+- **Built with:** ROS 2, Gazebo, MoveIt 2, React, TypeScript, Three.js, Python, FastAPI
+
 
 ### Remote-controlled robo race vehicle
 
@@ -71,6 +81,8 @@ Smart mirror running on a Raspberry Pi 4B (4 GB).
 Smart boat with camera-based features, using an ESP32-CAM.
 
 ### Forest fire detection with Telegram alerts
+
+[Code and demo video](https://github.com/hitheshs20057-prog/forest-fire-detection)
 
 Freelance project. A camera and sensor node watches a forest area and sends an alert to a Telegram chat when it detects fire. Shown working on a scale model.
 
